@@ -10,19 +10,19 @@
           "name": "Signature Swedish Massage",
           "duration": "60 min",
           "description": "Full-body relief with warm oil and slow, grounding pressure.",
-          "price": 350
+          "price": 400
         },
         {
-          "name": "Deep Tissue including",
+          "name": "Deep Tissue including Hot stone",
           "duration": "75 min",
           "description": "Focused release for tight shoulders, hips, and lower back.",
-          "price": 400
+          "price": 500
         },
         {
           "name": "Hot Stone Ritual",
           "duration": "90 min",
           "description": "Basalt stones and aromatic oil — the closest thing to stillness.",
-          "price": 450
+          "price": 550
         },
         {
           "name": "Indian Head Massage",
@@ -117,7 +117,7 @@
           "name": "Signature Foot Exfoliation & Gel Pedicure",
           "duration": "45 min",
           "description": "A refreshing foot exfoliation to smooth rough skin, followed by toenail care and gel polish for beautifully soft feet and a polished finish.",
-          "price": 200
+          "price": 250
         }
 
       ]
