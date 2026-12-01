@@ -44,31 +44,9 @@
           "duration": "40 min",
           "description": "A refreshing facial with cleansing, gentle exfoliation, a nourishing mask and a relaxing facial massage. Suitable for clients looking for a simple skin refresh.",
           "price": 350
-        },
-        {
-          "name": "Clarifying Facial",
-          "duration": "60 min",
-          "description": "A deep-cleansing facial focused on oily and congested skin. Includes cleansing, suitable exfoliation, and extractions when appropriate, followed by calming skincare.",
-          "price": 400
-        },
-        {
-          "name": "Lumière Signature Facial",
-          "duration": "90 min",
-          "description": "A personalised facial experience combining skin cleansing, selected skincare, facial massage and a mask chosen for your skin's needs. Additional treatments, including LED, may be offered when available and suitable.",
-          "price": "Coming Soon"
-        },
-        {
-          "name": "HydraFacial",
-          "duration": "Coming Soon",
-          "description": "A professional treatment designed to cleanse, exfoliate and hydrate the skin using specialised equipment. Available once the equipment, training and treatment protocols are in place.",
-          "price": "Coming Soon"
-        },
-        {
-          "name": "Laser Skin Treatments",
-          "duration": "Coming Soon",
-          "description": "Professional laser treatments for selected skin concerns. Treatment options will be confirmed after appropriate training, skin assessment and a suitability consultation.",
-          "price": "Coming Soon"
         }
+      
+       
       ]
     },
 
@@ -121,23 +99,8 @@
         }
 
       ]
-    },
-
-    {
-      "category": "Lashes",
-      "tagline": "Yours, only more luminous.",
-      "image": "images/billy-eylash.webp",
-      "imageAlt": "Eyelash extension treatment at Billy Aura Wellness Studio",
-      "items": [
-      
-       
-        {
-          "name": "individual Eyelash",
-          "duration": "60 min",
-          "description": "eyelash  extensions.",
-          "price": "Coming Soon"
-        }
-      ]
     }
+
+   
   ]
 }
